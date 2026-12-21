@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Islam A. Zaker</title>
-<meta name="claude:search" content="A one-page personal website for a presales solution architect, covering profile, key achievements, skills, career timeline, certifications and contact links. Light ice-blue page with deep ink text, a hot pink accent and an illustrated integration architecture diagram as the hero. A portfolio, resume site or online CV.">
+<meta name="claude:search" content="A one-page personal website for a presales solution architect, covering profile, key achievements, skills, career timeline, certifications and contact links. Light ice-blue page with deep ink text, a hot pink accent and a layered enterprise platform diagram (AI, IBM Cloud Paks, Kafka, OpenShift, Terraform) as the hero. A portfolio, resume site or online CV.">
 <meta name="description" content="Islam A. Zaker El-Ammary, Presales Solution Architect for enterprise integration, business automation and hybrid cloud, based in Riyadh.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -119,42 +119,72 @@ footer{border-top:1px solid var(--line);padding:22px max(5vw,16px);color:var(--s
       <p class="mail">Email: <code>islam.abdelzaker@gmail.com</code></p>
     </div>
     <div class="art" aria-hidden="true">
-      <svg viewBox="0 0 560 440" role="img">
+      <svg viewBox="0 0 560 470" role="img">
         <defs>
-          <linearGradient id="hub" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5c9a"/><stop offset="1" stop-color="#e01563"/></linearGradient>
-          <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d3a4b"/><stop offset="1" stop-color="#06222e"/></linearGradient>
-          <linearGradient id="cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cde8f1"/></linearGradient>
+          <linearGradient id="pan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e3a4c"/><stop offset="1" stop-color="#051a24"/></linearGradient>
+          <linearGradient id="ai" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2e7e"/><stop offset="1" stop-color="#ff6a4d"/></linearGradient>
+          <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#174d62"/><stop offset="1" stop-color="#0c3343"/></linearGradient>
+          <linearGradient id="kaf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b2b38"/><stop offset=".5" stop-color="#12455a"/><stop offset="1" stop-color="#0b2b38"/></linearGradient>
+          <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#5fb8d3" opacity=".18"/></pattern>
         </defs>
-        <!-- far layer: cloud platform -->
-        <path d="M70 360 C40 360 30 320 62 308 C58 270 110 258 128 284 C146 240 214 244 222 290 C250 270 300 286 292 320 C330 318 340 360 300 360 Z" fill="url(#cloud)" opacity=".9"/>
-        <path d="M300 352 C282 352 276 326 296 318 C296 292 334 284 346 304 C362 272 412 278 414 312 C440 306 460 330 444 352 Z" fill="url(#cloud)" opacity=".75"/>
-        <ellipse cx="280" cy="410" rx="230" ry="16" fill="#06222e" opacity=".12"/>
-        <!-- connectors -->
-        <g stroke="#06222e" stroke-width="3" fill="none" stroke-linecap="round" opacity=".85">
-          <path d="M150 92 C200 92 220 170 262 196"/>
-          <path d="M410 92 C360 92 340 170 298 196"/>
-          <path d="M120 228 L240 222"/>
-          <path d="M440 228 L320 222"/>
-          <path d="M150 352 C200 352 220 270 262 248"/>
-          <path d="M410 352 C360 352 340 270 298 248"/>
+        <rect x="8" y="8" width="544" height="454" rx="28" fill="#06222e" opacity=".18" transform="translate(6 8)"/>
+        <rect x="8" y="8" width="544" height="454" rx="28" fill="url(#pan)"/>
+        <rect x="8" y="8" width="544" height="454" rx="28" fill="url(#dots)"/>
+        <rect x="9" y="9" width="542" height="452" rx="27" fill="none" stroke="#5fb8d3" stroke-opacity=".25"/>
+        <g font-family="Space Grotesk,Inter,sans-serif">
+          <!-- AI layer -->
+          <rect x="36" y="34" width="488" height="62" rx="16" fill="url(#ai)"/>
+          <rect x="36" y="34" width="488" height="22" rx="11" fill="#fff" opacity=".12"/>
+          <circle cx="68" cy="65" r="14" fill="#fff" opacity=".95"/>
+          <path d="M68 55 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#ff2e7e"/>
+          <text x="92" y="61" font-size="17" font-weight="700" fill="#fff">Generative AI</text>
+          <text x="92" y="81" font-family="Inter,sans-serif" font-size="12.5" fill="#ffe3ee">IBM watsonx · Red Hat AI · RAG · MCP agents</text>
+          <!-- links AI to tiles -->
+          <g stroke="#ff2e7e" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"><path d="M150 96 V118"/><path d="M410 96 V118"/></g>
+          <!-- CP4BA -->
+          <rect x="36" y="118" width="236" height="148" rx="18" fill="url(#tile)" stroke="#2f7189" stroke-opacity=".6"/>
+          <rect x="52" y="134" width="40" height="40" rx="10" fill="#0f62fe"/>
+          <text x="72" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">BA</text>
+          <text x="104" y="150" font-size="16" font-weight="700" fill="#fff">IBM CP4BA</text>
+          <text x="104" y="168" font-family="Inter,sans-serif" font-size="12" fill="#9fc0cc">Business Automation</text>
+          <g font-family="Inter,sans-serif" font-size="12" fill="#dff1f7">
+            <rect x="52" y="188" width="98" height="28" rx="14" fill="#06222e"/><text x="101" y="206" text-anchor="middle">Workflow</text>
+            <rect x="158" y="188" width="98" height="28" rx="14" fill="#06222e"/><text x="207" y="206" text-anchor="middle">Decisions</text>
+            <rect x="52" y="224" width="98" height="28" rx="14" fill="#06222e"/><text x="101" y="242" text-anchor="middle">FileNet</text>
+            <rect x="158" y="224" width="98" height="28" rx="14" fill="#06222e"/><text x="207" y="242" text-anchor="middle">RPA</text>
+          </g>
+          <!-- CP4I -->
+          <rect x="288" y="118" width="236" height="148" rx="18" fill="url(#tile)" stroke="#2f7189" stroke-opacity=".6"/>
+          <rect x="304" y="134" width="40" height="40" rx="10" fill="#0f62fe"/>
+          <text x="324" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">I</text>
+          <text x="356" y="150" font-size="16" font-weight="700" fill="#fff">IBM CP4I</text>
+          <text x="356" y="168" font-family="Inter,sans-serif" font-size="12" fill="#9fc0cc">Integration</text>
+          <g font-family="Inter,sans-serif" font-size="12" fill="#dff1f7">
+            <rect x="304" y="188" width="98" height="28" rx="14" fill="#06222e"/><text x="353" y="206" text-anchor="middle">API Connect</text>
+            <rect x="410" y="188" width="98" height="28" rx="14" fill="#06222e"/><text x="459" y="206" text-anchor="middle">App Connect</text>
+            <rect x="304" y="224" width="98" height="28" rx="14" fill="#06222e"/><text x="353" y="242" text-anchor="middle">IBM MQ</text>
+            <rect x="410" y="224" width="98" height="28" rx="14" fill="#06222e"/><text x="459" y="242" text-anchor="middle">DataPower</text>
+          </g>
+          <!-- Confluent event stream -->
+          <rect x="36" y="282" width="488" height="50" rx="25" fill="url(#kaf)" stroke="#5fb8d3" stroke-opacity=".35"/>
+          <g fill="#5fb8d3"><circle cx="168" cy="307" r="4"/><circle cx="188" cy="307" r="4" opacity=".75"/><circle cx="208" cy="307" r="4" opacity=".5"/><circle cx="352" cy="307" r="4" opacity=".5"/><circle cx="372" cy="307" r="4" opacity=".75"/><circle cx="392" cy="307" r="4"/></g>
+          <path d="M412 307 h90" stroke="#5fb8d3" stroke-width="2" stroke-opacity=".5"/><path d="M496 301 l8 6 -8 6" fill="none" stroke="#5fb8d3" stroke-width="2"/>
+          <text x="58" y="303" font-size="15" font-weight="700" fill="#fff">Confluent</text>
+          <text x="58" y="320" font-family="Inter,sans-serif" font-size="12" fill="#9fc0cc">Kafka events</text>
+          <text x="280" y="312" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" fill="#dff1f7">real-time streams</text>
+          <!-- Red Hat OpenShift -->
+          <rect x="36" y="348" width="488" height="50" rx="16" fill="#ee0000"/>
+          <rect x="36" y="348" width="488" height="18" rx="9" fill="#fff" opacity=".12"/>
+          <path d="M62 380 q0 -14 14 -14 h4 q12 0 12 10 q0 6 -8 6 h-18 q-4 0 -4 -2z" fill="#fff"/>
+          <text x="104" y="378" font-size="16" font-weight="700" fill="#fff">Red Hat OpenShift</text>
+          <text x="512" y="378" text-anchor="end" font-family="Inter,sans-serif" font-size="12" fill="#ffe0e0">Kubernetes · containers</text>
+          <!-- Terraform + clouds -->
+          <rect x="36" y="410" width="196" height="38" rx="12" fill="#7b42bc"/>
+          <g fill="#fff"><path d="M54 418 l8 4.6 v9.2 l-8 -4.6z"/><path d="M64 424 l8 4.6 v9.2 l-8 -4.6z" opacity=".8"/><path d="M74 418 l8 -4.6 v9.2 l-8 4.6z" opacity=".6"/></g>
+          <text x="94" y="434" font-size="15" font-weight="700" fill="#fff">Terraform</text>
+          <rect x="244" y="410" width="280" height="38" rx="12" fill="#dff1f7"/>
+          <text x="384" y="434" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#06222e">Hybrid cloud · AWS · GCP · on-prem</text>
         </g>
-        <g fill="#ff2e7e"><circle cx="206" cy="140" r="5"/><circle cx="354" cy="300" r="5"/><circle cx="180" cy="225" r="5"/></g>
-        <!-- hub -->
-        <ellipse cx="282" cy="268" rx="64" ry="10" fill="#06222e" opacity=".2"/>
-        <rect x="222" y="172" width="120" height="96" rx="20" fill="url(#hub)"/>
-        <rect x="222" y="172" width="120" height="10" rx="5" fill="#fff" opacity=".35"/>
-        <text x="282" y="214" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="17" fill="#fff">Integration</text>
-        <text x="282" y="236" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="17" fill="#fff">hub</text>
-        <!-- nodes -->
-        <g font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#dff1f7">
-          <g><rect x="30" y="64" width="124" height="54" rx="12" fill="url(#card)"/><rect x="30" y="64" width="124" height="4" rx="2" fill="#5fb8d3"/><text x="92" y="88" text-anchor="middle">API Connect</text><text x="92" y="106" text-anchor="middle" font-weight="400" fill="#9fc0cc">APIs</text></g>
-          <g><rect x="406" y="64" width="124" height="54" rx="12" fill="url(#card)"/><rect x="406" y="64" width="124" height="4" rx="2" fill="#5fb8d3"/><text x="468" y="88" text-anchor="middle">Workflow</text><text x="468" y="106" text-anchor="middle" font-weight="400" fill="#9fc0cc">BAW · BPM</text></g>
-          <g><rect x="0" y="200" width="124" height="54" rx="12" fill="url(#card)"/><rect x="0" y="200" width="124" height="4" rx="2" fill="#5fb8d3"/><text x="62" y="224" text-anchor="middle">IBM MQ</text><text x="62" y="242" text-anchor="middle" font-weight="400" fill="#9fc0cc">messaging</text></g>
-          <g><rect x="436" y="200" width="124" height="54" rx="12" fill="url(#card)"/><rect x="436" y="200" width="124" height="4" rx="2" fill="#5fb8d3"/><text x="498" y="224" text-anchor="middle">Kafka</text><text x="498" y="242" text-anchor="middle" font-weight="400" fill="#9fc0cc">events</text></g>
-          <g><rect x="30" y="326" width="124" height="54" rx="12" fill="url(#card)"/><rect x="30" y="326" width="124" height="4" rx="2" fill="#5fb8d3"/><text x="92" y="350" text-anchor="middle">FileNet</text><text x="92" y="368" text-anchor="middle" font-weight="400" fill="#9fc0cc">content</text></g>
-          <g><rect x="406" y="326" width="124" height="54" rx="12" fill="url(#card)"/><rect x="406" y="326" width="124" height="4" rx="2" fill="#5fb8d3"/><text x="468" y="350" text-anchor="middle">watsonx</text><text x="468" y="368" text-anchor="middle" font-weight="400" fill="#9fc0cc">AI</text></g>
-        </g>
-        <text x="280" y="432" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="14" font-weight="500" fill="currentColor" opacity=".7">on Red Hat OpenShift, hybrid cloud</text>
       </svg>
     </div>
   </div>
