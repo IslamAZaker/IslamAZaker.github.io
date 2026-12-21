@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Islam A. Zaker</title>
+<meta name="claude:search" content="A one-page personal website for a presales solution architect, covering profile, key achievements, skills, career timeline, certifications and contact links. Light ice-blue page with deep ink text, a hot pink accent and an illustrated integration architecture diagram as the hero. A portfolio, resume site or online CV.">
+<meta name="description" content="Islam A. Zaker El-Ammary, Presales Solution Architect for enterprise integration, business automation and hybrid cloud, based in Riyadh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e6f4f9);--soft:light-dark(#3d5a66,#9fc0cc);--panel:light-dark(#ffffff,#0b2f3d);--line:light-dark(#b9dbe6,#184656);--pink:#ff2e7e;--deep:#06222e;--ice:#dff1f7}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:28px}
+h3{font-size:20px;font-weight:700}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:4px}
+p{margin:0 0 14px;max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:"Space Grotesk",sans-serif;font-size:18px;margin-right:auto}
+nav .scroll{display:flex;gap:4px}
+nav .scroll a{text-decoration:none;color:var(--soft);font-weight:500;padding:10px 10px;border-radius:8px}
+nav .scroll a:hover{color:var(--ink);background:var(--panel)}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+@media(max-width:700px){nav .wrap{flex-wrap:nowrap}nav b{display:none}nav .scroll{margin-inline:-6px}}
+
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(38px,5.4vw,60px);font-weight:700;margin-bottom:16px}
+.role{font-size:clamp(18px,2vw,22px);font-weight:600;margin-bottom:6px}
+.where{color:var(--soft);margin-bottom:22px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+@media(prefers-reduced-motion:reduce){.btn:hover{transform:none}}
+.mail{margin-top:14px;color:var(--soft);font-size:15px}
+.mail code{font:inherit;color:var(--ink)}
+.art svg{width:100%;height:auto;display:block}
+
+.stats{background:var(--deep);color:var(--ice)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+@media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(40px,5vw,64px);line-height:1;color:var(--pink)}
+.stat span{display:block;margin-top:8px;color:#b8d6e1;font-size:15px}
+
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.wins{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.wins li{background:var(--panel);border-radius:14px;padding:16px 18px;border:1px solid var(--line)}
+.wins li strong{color:var(--pink)}
+
+.skills{background:var(--panel)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:28px 36px}
+.grid h3{margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.tags li{background:var(--bg);border:1px solid var(--line);padding:5px 11px;border-radius:999px;font-size:14px}
+
+.tl{display:grid;gap:0}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:28px 0;border-top:2px solid var(--ink)}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr);gap:8px}}
+.when{font-family:"Space Grotesk",sans-serif;font-weight:500;color:var(--soft)}
+.job h3{font-size:clamp(20px,2.4vw,26px)}
+.org{font-weight:600;margin:6px 0 12px}
+.job ul{margin:0 0 12px;padding-left:20px;max-width:75ch}
+.job li{margin-bottom:6px}
+.tech{font-size:14px;color:var(--soft)}
+.tech b{color:var(--ink)}
+.bar{height:8px;background:var(--line);border-radius:4px;margin-top:6px;position:relative;max-width:180px}
+.bar i{position:absolute;top:0;bottom:0;background:var(--pink);border-radius:4px}
+
+.creds{background:var(--deep);color:var(--ice)}
+.creds h2,.creds h3{color:var(--ice)}
+.creds .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.cert{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.cert li{padding:12px 14px;border:1px solid #1d5568;border-radius:12px;background:#0b2f3d}
+.cert small{display:block;color:#9fc0cc;font-size:13px}
+.edu p{color:#d3e8ef}
+.edu strong{color:#fff}
+
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);padding:22px max(5vw,16px);color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <b>Islam A. Zaker</b>
+    <div class="scroll">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Islam A. Zaker El-Ammary</h1>
+      <p class="role">Presales Solution Architect</p>
+      <p class="where">Enterprise Integration, Business Automation and Hybrid Cloud · Riyadh, Saudi Arabia</p>
+      <p>I design and shape mission-critical IBM and Red Hat solutions for banking, government and public-sector organizations, from discovery workshops and RFP responses through to delivery, governance and team leadership.</p>
+      <div class="cta">
+        <a class="btn main" href="https://www.linkedin.com/in/islam-a-zaker-7a977922" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://www.credly.com/users/islam-a-zaker" target="_blank" rel="noopener">Credly badges</a>
+        <a class="btn" href="mailto:islam.abdelzaker@gmail.com">Email me</a>
+      </div>
+      <p class="mail">Email: <code>islam.abdelzaker@gmail.com</code></p>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 560 440" role="img">
+        <defs>
+          <linearGradient id="hub" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5c9a"/><stop offset="1" stop-color="#e01563"/></linearGradient>
+          <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d3a4b"/><stop offset="1" stop-color="#06222e"/></linearGradient>
+          <linearGradient id="cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cde8f1"/></linearGradient>
+        </defs>
+        <!-- far layer: cloud platform -->
+        <path d="M70 360 C40 360 30 320 62 308 C58 270 110 258 128 284 C146 240 214 244 222 290 C250 270 300 286 292 320 C330 318 340 360 300 360 Z" fill="url(#cloud)" opacity=".9"/>
+        <path d="M300 352 C282 352 276 326 296 318 C296 292 334 284 346 304 C362 272 412 278 414 312 C440 306 460 330 444 352 Z" fill="url(#cloud)" opacity=".75"/>
+        <ellipse cx="280" cy="410" rx="230" ry="16" fill="#06222e" opacity=".12"/>
+        <!-- connectors -->
+        <g stroke="#06222e" stroke-width="3" fill="none" stroke-linecap="round" opacity=".85">
+          <path d="M150 92 C200 92 220 170 262 196"/>
+          <path d="M410 92 C360 92 340 170 298 196"/>
+          <path d="M120 228 L240 222"/>
+          <path d="M440 228 L320 222"/>
+          <path d="M150 352 C200 352 220 270 262 248"/>
+          <path d="M410 352 C360 352 340 270 298 248"/>
+        </g>
+        <g fill="#ff2e7e"><circle cx="206" cy="140" r="5"/><circle cx="354" cy="300" r="5"/><circle cx="180" cy="225" r="5"/></g>
+        <!-- hub -->
+        <ellipse cx="282" cy="268" rx="64" ry="10" fill="#06222e" opacity=".2"/>
+        <rect x="222" y="172" width="120" height="96" rx="20" fill="url(#hub)"/>
+        <rect x="222" y="172" width="120" height="10" rx="5" fill="#fff" opacity=".35"/>
+        <text x="282" y="214" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="17" fill="#fff">Integration</text>
+        <text x="282" y="236" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="17" fill="#fff">hub</text>
+        <!-- nodes -->
+        <g font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#dff1f7">
+          <g><rect x="30" y="64" width="124" height="54" rx="12" fill="url(#card)"/><rect x="30" y="64" width="124" height="4" rx="2" fill="#5fb8d3"/><text x="92" y="88" text-anchor="middle">API Connect</text><text x="92" y="106" text-anchor="middle" font-weight="400" fill="#9fc0cc">APIs</text></g>
+          <g><rect x="406" y="64" width="124" height="54" rx="12" fill="url(#card)"/><rect x="406" y="64" width="124" height="4" rx="2" fill="#5fb8d3"/><text x="468" y="88" text-anchor="middle">Workflow</text><text x="468" y="106" text-anchor="middle" font-weight="400" fill="#9fc0cc">BAW · BPM</text></g>
+          <g><rect x="0" y="200" width="124" height="54" rx="12" fill="url(#card)"/><rect x="0" y="200" width="124" height="4" rx="2" fill="#5fb8d3"/><text x="62" y="224" text-anchor="middle">IBM MQ</text><text x="62" y="242" text-anchor="middle" font-weight="400" fill="#9fc0cc">messaging</text></g>
+          <g><rect x="436" y="200" width="124" height="54" rx="12" fill="url(#card)"/><rect x="436" y="200" width="124" height="4" rx="2" fill="#5fb8d3"/><text x="498" y="224" text-anchor="middle">Kafka</text><text x="498" y="242" text-anchor="middle" font-weight="400" fill="#9fc0cc">events</text></g>
+          <g><rect x="30" y="326" width="124" height="54" rx="12" fill="url(#card)"/><rect x="30" y="326" width="124" height="4" rx="2" fill="#5fb8d3"/><text x="92" y="350" text-anchor="middle">FileNet</text><text x="92" y="368" text-anchor="middle" font-weight="400" fill="#9fc0cc">content</text></g>
+          <g><rect x="406" y="326" width="124" height="54" rx="12" fill="url(#card)"/><rect x="406" y="326" width="124" height="4" rx="2" fill="#5fb8d3"/><text x="468" y="350" text-anchor="middle">watsonx</text><text x="468" y="368" text-anchor="middle" font-weight="400" fill="#9fc0cc">AI</text></g>
+        </g>
+        <text x="280" y="432" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="14" font-weight="500" fill="currentColor" opacity=".7">on Red Hat OpenShift, hybrid cloud</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="band stats" aria-label="At a glance">
+  <div class="wrap">
+    <div class="stat"><strong>15+</strong><span>years designing and delivering enterprise solutions</span></div>
+    <div class="stat"><strong>40+</strong><span>mission-critical banking services enabled for SAMA</span></div>
+    <div class="stat"><strong>7</strong><span>professional certifications across TOGAF, AWS, Red Hat and IBM</span></div>
+    <div class="stat"><strong>2</strong><span>countries served: Saudi Arabia and Egypt</span></div>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>About</h2>
+      <p>I'm a Presales Solution Architect and technical leader with over 15 years of experience designing and delivering mission-critical enterprise solutions for banking, government and public-sector organizations across Saudi Arabia and Egypt.</p>
+      <p>I specialize in IBM Integration, IBM Business Automation and Red Hat hybrid cloud platforms, and work across the full lifecycle: discovery workshops, RFP responses and solution sizing through to implementation, governance and team leadership.</p>
+      <p>At the Saudi Central Bank (SAMA) I contributed to critical systems and enterprise automation frameworks, coordinating client stakeholders, engineering teams and vendors to keep services stable. I've also contributed to strategic modernization initiatives for Commercial International Bank (CIB) and Banque Misr.</p>
+      <p>Pairing presales and delivery leadership with deep hands-on expertise lets me engage credibly with executives and vendors, get to root causes quickly, and align business objectives, technology and delivery commitments.</p>
+    </div>
+    <div>
+      <h3 style="margin:8px 0 16px">Key achievements</h3>
+      <ul class="wins">
+        <li>Led delivery of the <strong>Tanfeeth and Watheeq</strong> automation frameworks, enabling 40+ mission-critical banking services for SAMA.</li>
+        <li>Delivered IBM automation and integration solutions for <strong>SAMA, CIB and Banque Misr</strong>.</li>
+        <li>Moved from hands-on delivery into <strong>presales leadership</strong>, owning end-to-end IBM and Red Hat solutions.</li>
+        <li>Built and mentored engineering teams, improving performance, scalability and code quality.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band skills" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="grid" id="skillGrid"></div>
+  </div>
+</section>
+
+<section class="band" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="tl" id="jobs"></div>
+  </div>
+</section>
+
+<section class="band creds" id="credentials">
+  <div class="wrap">
+    <h2>Credentials</h2>
+    <div class="grid">
+      <div>
+        <h3 style="margin-bottom:14px">Certifications</h3>
+        <ul class="cert" id="certs"></ul>
+      </div>
+      <div class="edu">
+        <h3 style="margin-bottom:14px">Education</h3>
+        <p><strong>BSc in Computer Science</strong><br>Helwan University, Cairo · 2009</p>
+        <p><strong>Diploma in E-Business Development</strong><br>Information Technology Institute (ITI), Cairo · 2012</p>
+        <h3 style="margin:28px 0 14px">Languages</h3>
+        <p>Arabic (native) · English (professional)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2 style="margin-bottom:14px">Let's talk</h2>
+      <p>Planning an integration, automation or hybrid cloud initiative? I'm happy to discuss architecture, sizing or a proof of concept.</p>
+      <p class="mail">Email: <code>islam.abdelzaker@gmail.com</code></p>
+    </div>
+    <div class="cta">
+      <a class="btn main" href="mailto:islam.abdelzaker@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/islam-a-zaker-7a977922" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">© 2026 Islam A. Zaker El-Ammary · Riyadh, Saudi Arabia</div></footer>
+
+<script>
+{
+const skills=[
+ ["Presales",["Solution architecture","RFP / RFI responses","Technical proposals","Sizing & capacity planning","Licensing","Statements of work","Competitive positioning","PoCs & demos","Transformation roadmaps"]],
+ ["Architecture",["Enterprise architecture (TOGAF)","Solution architecture","Integration architecture","Microservices","API-led integration","Event-driven architecture","Enterprise integration patterns","REST APIs","Application modernization"]],
+ ["Integration",["IBM Cloud Pak for Integration","IBM API Connect","IBM App Connect Enterprise","IBM MQ","IBM DataPower","IBM Integration Bus","Confluent Kafka"]],
+ ["Business automation",["IBM Cloud Pak for Business Automation","IBM BAW / BPM","IBM ODM / Decision Automation","IBM FileNet (ECM)","IBM Datacap","IBM RPA","Process mining"]],
+ ["Cloud & DevOps",["Hybrid cloud","Red Hat OpenShift","Kubernetes","Containers","AWS","Google Cloud","Terraform"]],
+ ["Artificial intelligence",["Generative AI","IBM watsonx","Red Hat AI","RAG","Model Context Protocol (MCP)","AI coding assistants (Claude Code, IBM Bob)"]],
+ ["Business & leadership",["Executive stakeholder engagement","Discovery workshops","Solution governance","Vendor & partner management","Risk & dependency management","Escalation management","Account growth","Team leadership & mentoring"]]
+];
+const jobs=[
+ {t:"Presales Solution Architect (IBM Brands)",o:"Saudi Business Machines (SBM), IBM & Red Hat Platinum Partner · Riyadh",w:"Jan 2026 – Present",s:2026,e:2027,
+  b:["Lead presales for digital transformation opportunities across banking, government and public-sector clients, owning end-to-end solutions on IBM Automation, IBM Integration and Red Hat platforms.","Run discovery workshops, current-state assessments and solution design sessions with business leaders and senior technical stakeholders.","Own RFP/RFI responses, technical proposals, competitive positioning, sizing, capacity planning and licensing; write SOWs and implementation roadmaps.","Shape integration modernization and intelligent automation (BPM, ECM, RPA, process mining, decision automation) on IBM CP4BA and CP4I, deployed on OpenShift.","Deliver proofs of concept and demos that show business value and technical fit to decision-makers.","Own solution governance across the pursuit lifecycle and grow accounts through cross-sell and long-term relationships."],
+  x:"IBM CP4BA, IBM CP4I, API Connect, App Connect Enterprise, IBM MQ, FileNet, IBM RPA, watsonx, Red Hat OpenShift"},
+ {t:"Technical Team Lead",o:"Saudi Business Machines (SBM) · Riyadh",w:"Feb 2021 – Dec 2025",s:2021.1,e:2026,
+  b:["Led delivery of the Tanfeeth and Watheeq automation frameworks, enabling 40+ mission-critical banking services for the Saudi Central Bank (SAMA).","Designed and implemented automation on IBM Business Automation Workflow, integrated through API Connect and App Connect Enterprise.","Automated complex business workflows, reducing manual effort for core banking operations.","Coordinated client stakeholders, engineering teams and vendors (IBM, Red Hat) to keep services stable and resolve critical issues on time.","Led and mentored the engineering team, improving performance, scalability and code quality."],
+  x:"IBM BAW, API Connect, App Connect Enterprise, Red Hat OpenShift"},
+ {t:"Senior Solutions Developer",o:"Saudi Business Machines (SBM) · Riyadh",w:"Apr 2018 – Jan 2021",s:2018.25,e:2021.1,
+  b:["Designed and delivered IBM automation solutions supporting mission-critical processes at SAMA.","Integrated enterprise systems including API Connect, App Connect and OpenText for reliable end-to-end interoperability.","Built reusable, modular UI and backend components that sped up delivery.","Ran code reviews and knowledge-sharing sessions across the team."],
+  x:"IBM BPM / BAW, API Connect, App Connect, OpenText"},
+ {t:"Senior Solutions Developer",o:"IBM Egypt, Cairo Innovation Center · Cairo",w:"Mar 2014 – Apr 2018",s:2014.2,e:2018.25,
+  b:["Delivered IBM BPM automation for major banks and enterprises including Banque Misr, CIB and LDC, plus internal IBM workflow projects.","Integrated IBM BPM with IBM Integration Bus, FileNet, SharePoint and legacy systems.","Contributed to strategic modernization initiatives for CIB and Banque Misr, and trained client teams to support adoption."],
+  x:"IBM BPM, IBM Integration Bus, IBM FileNet, Microsoft SharePoint"},
+ {t:"Solutions Developer",o:"Knowledge Foundation Systems · Cairo",w:"Oct 2012 – Mar 2014",s:2012.75,e:2014.2,
+  b:["Built enterprise SharePoint solutions: intranet portals, document management and workflow automation.","Developed ASP.NET and full-stack applications that automated manual business processes."],
+  x:"Microsoft SharePoint, ASP.NET"}
+];
+const certs=[
+ ["TOGAF Enterprise Architecture","The Open Group"],
+ ["AWS Certified Solutions Architect – Associate","Amazon Web Services"],
+ ["Certified Specialist in Managing Containers (OpenShift)","Red Hat"],
+ ["Certified Solution Architect – Cloud Pak for Integration","IBM"],
+ ["Certified Solution Architect – Cloud Pak for Business Automation (Standard & Professional)","IBM"],
+ ["IBM Certified Developer","IBM"],
+ ["Certified Scrum Developer",""]
+];
+const S=2012.75,E=2027,span=E-S;
+document.getElementById('skillGrid').innerHTML=skills.map(([h,l])=>`<div><h3>${h}</h3><ul class="tags">${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<article class="job"><div><div class="when">${j.w}</div><div class="bar" aria-hidden="true"><i style="left:${(j.s-S)/span*100}%;width:${(j.e-j.s)/span*100}%"></i></div></div><div><h3>${j.t}</h3><div class="org">${j.o}</div><ul>${j.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tech"><b>Technologies:</b> ${j.x}</div></div></article>`).join('');
+document.getElementById('certs').innerHTML=certs.map(([n,o])=>`<li>${n}${o?`<small>${o}</small>`:""}</li>`).join('');
+}
+</script>
+</body>
+</html>
